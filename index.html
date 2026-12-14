@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Personal website of Your Name.">
+  <meta name="description" content="The obligatory personal website of 
+	  Martiens Venter.">
   <title>Martiens' Math</title>
   <style>
     :root {
@@ -156,6 +157,39 @@
       font-size: 0.78rem;
     }
 
+    .slides-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .slides-list li {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      padding: 12px 0;
+    }
+
+    .slides-list li:first-child {
+      padding-top: 0;
+    }
+
+    .slides-list a {
+      text-decoration: none;
+    }
+
+    .slides-list a:hover {
+      text-decoration: underline;
+    }
+
+    .slides-meta {
+      flex: 0 0 auto;
+      color: var(--muted);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 0.78rem;
+    }
+	  
     footer {
       margin-top: 64px;
       padding-top: 18px;
@@ -184,7 +218,7 @@
 <body>
   <main class="page">
     <header>
-	<p class="subtitle"> The obligatory grad-student personal website of </p>
+	<p class="subtitle"> The obligatory personal website of </p>
 		<h1>Martiens Venter</h1>
       <p class="subtitle"> Jack of a Couple of Trades · Master of Maybe, Like, 7/8ths of One · Aspiring Mathematician </p>
 
@@ -258,6 +292,19 @@ Quantised Universal Enveloping Algebra Uq(sl2(C))</a>
 			particularly useful outside of the talk. If you fancy yourself imaginative, you are 
 			none the less welcome to take a look.
 		</p>
+		<ul class="slides-list">
+		<li>
+          <a href="slides/surprise.pdf">Quantum Groups and Surprise Knot Theory</a>
+          <span class="slides-meta">Talk I gave while visiting my supervisor at Nelson Mandela 
+			  University · Sep 2025</span>
+        </li>
+        <li>
+          <a href="slides/msc_presentation.pdf">Quantum Groups, Knot Theory
+and Modular Categories</a>
+          <span class="slides-meta">Presentation on my MSc dissertation, given during the annual 
+			  SAMS Congress at Nelson Mandela University· Dec 2025</span>
+        </li>
+      </ul>
 	</section>
 
     <section id="contact">
@@ -272,7 +319,7 @@ Quantised Universal Enveloping Algebra Uq(sl2(C))</a>
     </section>
 
     <footer>
-      <p>© <span id="year">2026</span> Your Name</p>
+      <p>© <span id="year">2026</span> Martiens Venter</p>
     </footer>
   </main>
 
